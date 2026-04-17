@@ -1,0 +1,425 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #fff1f5, #fde2e4);
+    color: #4a2c2a;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.logo img {
+    width: 100%;
+    max-width: 600px;
+}
+
+.logo h1 {
+    font-size: 3rem;
+    color: #b03060;
+    letter-spacing: 1px;
+}
+
+.logo p {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+/* BOX */
+.box {
+    padding: 20px;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.hero h2 {
+    color: #7a1f2b;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.hero p {
+    line-height: 1.6;
+}
+
+/* CATÁLOGO */
+.catalogo {
+    padding: 50px 20px;
+}
+
+.catalogo h2 {
+    text-align: center;
+    color: #7a1f2b;
+    margin-bottom: 30px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+/* CARD PADRÃO LOJA */
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    /* REMOVE ALTURA FIXA */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* IMAGEM */
+.card img {
+    width: 100%;
+    height: 500px;
+    /* maior */
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* TEXTO */
+.card h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* CARD PERSONALIZADO DESTACADO */
+.card.personalizado {
+    border: 2px solid #b03060;
+    background: linear-gradient(135deg, #fff1f5, #ffffff);
+    position: relative;
+    overflow: hidden;
+}
+
+/* efeito visual leve */
+.card.personalizado::before {
+    content: "PERSONALIZADO";
+    position: absolute;
+    top: 10px;
+    right: -40px;
+    background: #b03060;
+    color: white;
+    padding: 5px 50px;
+    transform: rotate(45deg);
+    font-size: 10px;
+    font-weight: bold;
+}
+
+/* SELECTS */
+.card select {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BOTÃO PERSONALIZADO */
+.personalizado-btn {
+    background: linear-gradient(45deg, #b03060, #ff6b9d);
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.personalizado-btn:hover {
+    transform: scale(1.05);
+}
+
+/* descrição */
+.card .descricao {
+    font-size: 0.85rem;
+    margin: 8px 0;
+    color: #555;
+    line-height: 1.4;
+}
+
+/* botão especial */
+.personalizado-btn {
+    background: linear-gradient(45deg, #b03060, #ff6b9d);
+}
+
+.personalizado-btn:hover {
+    transform: scale(1.05);
+}
+
+.preco {
+    font-weight: 600;
+    color: #b03060;
+}
+
+/* BOTÃO */
+.btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #3a7d44;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #2e6336;
+}
+
+/* ========================= */
+/* 📱 RESPONSIVIDADE */
+/* ========================= */
+
+/* Telas menores que 1629px */
+@media (max-width: 1629px) {
+    .logo img {
+        max-width: 500px;
+    }
+
+    .logo h1 {
+        font-size: 2rem;
+    }
+
+    .logo p {
+        font-size: 1.2rem;
+    }
+}
+
+/* Tablets */
+@media (max-width: 1024px) {
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .box {
+        font-size: 1rem;
+    }
+}
+
+/* Celulares grandes */
+@media (max-width: 768px) {
+    .logo img {
+        max-width: 350px;
+    }
+
+    .logo h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Celulares pequenos */
+@media (max-width: 480px) {
+    .logo img {
+        max-width: 250px;
+    }
+
+    .logo p {
+        font-size: 1rem;
+    }
+
+    .hero {
+        padding: 20px 10px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
+
+/* FUNDO */
+.bg-floral {
+    background: linear-gradient(to bottom, #fff1f5, #fde2e4);
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 30px;
+}
+
+.logo img {
+    max-width: 200px;
+    border-radius: 50%;
+}
+
+.logo h1 {
+    color: #b03060;
+}
+
+/* BANNER */
+.banner {
+    background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+}
+
+.banner h2 {
+    font-size: 2.5rem;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 30px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* BOTÃO */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px;
+    background: #25d366;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+/* WHATSAPP FLUTUANTE */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    font-size: 28px;
+    padding: 16px;
+    border-radius: 50%;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    z-index: 999;
+}
+
+/* RODAPÉ */
+.footer {
+    background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+    color: #000000;
+    padding: 40px 20px 20px;
+    margin-top: 50px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+.footer-box h3 {
+    margin-bottom: 10px;
+}
+
+.footer-box p {
+    font-size: 0.9rem;
+}
+
+/* REDES SOCIAIS */
+.social a {
+    color: white;
+    font-size: 20px;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    color: #ffd1dc;
+}
+
+/* COPYRIGHT */
+.copy {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
+.card {
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.card h3 {
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.preco {
+    font-size: 1rem;
+    color: #b03060;
+}
+
+.info-bar {
+    text-align: center;
+    padding: 10px;
+    background: #fff;
+    font-size: 0.9rem;
+    color: #7a1f2b;
+    border-bottom: 1px solid #eee;
+}
